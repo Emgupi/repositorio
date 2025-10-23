@@ -1,0 +1,75 @@
+/* ======== Estilo general ======== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* ======== Contenedor del formulario ======== */
+form {
+    background-color: #fff;
+    padding: 25px 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    width: 320px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* ======== Encabezado ======== */
+h1 {
+    text-align: center;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+/* ======== Etiquetas ======== */
+label {
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+/* ======== Campos de entrada ======== */
+input, select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+/* ======== Botón ======== */
+button {
+    background-color: #0078ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: #005fcc;
+}
+
+/* ======== Resultado ======== */
+#resultado {
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Colores dinámicos si quieres usar clases JS opcionalmente */
+.resultado-verdadero {
+    color: green;
+}
+
+.resultado-falso {
+    color: red;
+}
